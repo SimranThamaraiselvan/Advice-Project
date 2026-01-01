@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap');
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*{
+  font-family: "Inter", sans-serif;
+}
+
+body{
+  width: 100vw;
+  height: 100vh;
+  background-color:#ef5777;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+div{
+  color: #fff;
+  text-align: center;
+}
+
+div h3{
+  font-size: 20px;
+  font-weight: 500;
+}
+
+div button{
+  border: none;
+  background-color: #575fcf;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-size: 18px;
+}
+
+b{
+ color: #2c3a47;
+ background-color: #fff;
+ border-radius: 50%;
+ padding: 5px;
+}
